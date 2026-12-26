@@ -51,67 +51,56 @@ export default {
     "offer": {
       "title": "The Offer",
       "items": [
-        "Consultation",
-        "UI/UX Design",
-        "Full Stack Development",
-        "AI Solutions",
-        "Social Media Management",
-        "Search Engine Optimization (SEO)",
-        "Business Automation",
-        "Motion Graphics & Video"
+        "Advice and Planning",
+        "Automating Repetitive Work",
+        "Chatbots & AI Assistants",
+        "Custom Softwares and Apps",
+        "Getting Found On Google (SEO)",
+        "Simple, Creative & User-Friendly Designs",
+        " Websites for Businesses"
       ]
     },
     "work": {
       "title": "The Work",
       "kinds": [
         {
-          "name": "Digital Platforms",
-          "text": "Websites, digital products, and online experiences.",
+          "name": "Websites & Stores",
+          "text": "",
           "items": [
-            "Marketing Websites & Landing Pages",
-            "E-commerce Stores",
-            "Web Applications & Portals",
-            "Content Management Systems (CMS)"
+            "Business Websites",
+            "E-Commerce Stores",
+            "One-Page Sites for Launches & Offers",
+            "Sites You Can Update Yourself (CMS)"
           ]
         },
         {
-          "name": "Intelligent Products",
-          "text": "AI-powered tools and connected digital systems.",
+          "name": "Apps and Softwares",
+          "text": "",
           "items": [
-            "AI-Powered Applications",
-            "AI Chatbots & Virtual Assistants",
-            "Custom Business Tools",
-            "API Integrations"
+            "Tools Made Just for Your Business",
+            "Logins for Your Customers or Team",
+            "Customer & Enquiry Tracking",
+            "One Screen to See It All"
           ]
         },
         {
-          "name": "Digital Performance",
-          "text": "Digital assets and measurement systems that support online growth.",
+          "name": "AI & Automation",
+          "text": "",
           "items": [
-            "SEO-Ready Website Structures",
-            "Conversion-Focused Landing Pages",
-            "Analytics Dashboards",
-            "Performance Reports"
+            "Chatbots That Answer Customers",
+            "AI Helpers for Everyday Tasks",
+            "Repeat Jobs That Run Themselves",
+            "Apps That Talk to Each Other"
           ]
         },
         {
-          "name": "Visual Content",
-          "text": "Visual assets created for brands, campaigns, and digital platforms.",
+          "name": "Getting Noticed",
+          "text": "",
           "items": [
-            "Motion Graphics & Animations",
-            "Promotional Videos",
-            "Social Media Creatives",
-            "Digital Brand Assets"
-          ]
-        },
-        {
-          "name": "Business Systems",
-          "text": "Practical systems that improve business operations.",
-          "items": [
-            "Automated Workflows",
-            "Admin Panels & Dashboards",
-            "Lead Management Systems",
-            "Reporting & Integration Pipelines"
+            "Showing Up on Google",
+            "Pages That Bring In Enquiries",
+            "Promo Videos & Brand Graphics",
+            "Easy-to-Read Reports"
           ]
         }
       ]
